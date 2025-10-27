@@ -1,0 +1,66 @@
+.cargos-container {
+    background-color: #101922;
+    color: #f1f5f9;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+.cargos-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+/* Grid de tarjetas */
+.cargos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Tarjeta individual */
+.cargo-card {
+    background-color: #1e293b;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    transition: transform 0.2s ease;
+}
+
+.cargo-card:hover {
+    transform: translateY(-4px);
+}
+
+.cargo-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.cargo-area {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.cargo-fecha {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.cargo-estado {
+    background-color: #b45309;
+    color: #e4c22d;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    align-self: flex-start;
+}
+
+/* Botones */
+.cargo-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}

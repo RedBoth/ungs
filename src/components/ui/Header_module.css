@@ -1,0 +1,92 @@
+/* Fondo oscuro general del header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #101922; /* similar al de la imagen */
+    color: #e2e8f0;
+    padding: 0.75rem 2rem;
+}
+
+/* Sección izquierda: logo + nav */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 1.4rem;
+}
+
+.logo-text {
+    color: #f8fafc;
+}
+
+/* Navegación */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-item {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+    position: relative;
+}
+
+/* Hover o seleccionado */
+.nav-item:hover {
+    color: #60a5fa;
+}
+
+.nav-item.active {
+    color: #60a5fa;
+}
+
+.nav-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #60a5fa;
+    border-radius: 2px;
+}
+
+/* Sección derecha: usuario */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-name {
+    font-size: 0.95rem;
+    color: #f1f5f9;
+}
+
+/* Avatar circular */
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    background-color: #475569;
+    border-radius: 50%;
+    background-image: url("https://via.placeholder.com/36");
+    background-size: cover;
+    background-position: center;
+}

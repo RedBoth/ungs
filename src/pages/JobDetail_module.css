@@ -1,0 +1,113 @@
+.detalle-cargo {
+    color: #e2e8f0;
+    background-color: #101922;
+    min-height: 100vh;
+    padding: 2rem 4rem;
+    font-family: "Roboto", sans-serif;
+}
+
+.titulo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.subtitulo {
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+.info-section,
+.postulantes-section {
+    margin-bottom: 2.5rem;
+}
+
+.info-section h2,
+.postulantes-section h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #334155;
+    margin: 0.5rem 0 1.5rem 0;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-block {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+.estado {
+    background-color: #166534b0;
+    color: #13e779fb;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.acciones {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.aprobar {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.titulo-tabla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+
+.tabla-postulantes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabla-postulantes th,
+.tabla-postulantes td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid #1e293b;
+    text-align: left;
+}
+
+.tabla-postulantes th {
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.tabla-postulantes tr:hover {
+    background-color: #1e293b;
+}
+
+.link {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
